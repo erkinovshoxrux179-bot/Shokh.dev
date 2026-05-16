@@ -1,0 +1,333 @@
+{
+  "projects": {
+    "black-ember": {
+      "images": [
+        "/projects/black-ember/snapinsta-ai_3778735961975663435.jpg",
+        "/projects/black-ember/snapinsta-ai_3778735962151800169.jpg",
+        "/projects/black-ember/snapinsta-ai_3778735962185392975.jpg",
+        "/projects/black-ember/snapinsta-ai_3779490586840008096.jpg"
+      ],
+      "videos": [],
+      "count": 4,
+      "folder": "black_ember"
+    },
+    "brewluxe": {
+      "images": [
+        "/projects/brewluxe/snapinsta-ai_3834196024282284704.jpg",
+        "/projects/brewluxe/snapinsta-ai_3834905726465301763.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660715478840373.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660715646629095.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660715847972842.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660715931859317.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660716124762086.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660716426776987.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660716435169531.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660717055876085.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660717139819474.jpg",
+        "/projects/brewluxe/snapinsta-ai_3835660718062504101.jpg"
+      ],
+      "videos": [],
+      "count": 12,
+      "folder": "brewluxe"
+    },
+    "brilo": {
+      "images": [
+        "/projects/brilo/snapinsta-ai_3798628503546121238.jpg",
+        "/projects/brilo/snapinsta-ai_3798628503764259100.jpg",
+        "/projects/brilo/snapinsta-ai_3798628503923599980.jpg",
+        "/projects/brilo/snapinsta-ai_3798628504292727365.jpg",
+        "/projects/brilo/snapinsta-ai_3798628504955447688.jpg",
+        "/projects/brilo/snapinsta-ai_3798628505098050013.jpg",
+        "/projects/brilo/snapinsta-ai_3798628505173493036.jpg",
+        "/projects/brilo/snapinsta-ai_3798628507035773016.jpg",
+        "/projects/brilo/snapinsta-ai_3798628507354579457.jpg",
+        "/projects/brilo/snapinsta-ai_3798628510651309560.jpg"
+      ],
+      "videos": [
+        "/projects/brilo/snapinsta-ai_3799029620062423122.mp4"
+      ],
+      "count": 11,
+      "folder": "brilo"
+    },
+    "codecrafters": {
+      "images": [
+        "/projects/codecrafters/snapinsta-ai_3804812414488051082.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812414513217101.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812414521616327.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812414538397322.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812414974578233.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812415033339042.jpg",
+        "/projects/codecrafters/snapinsta-ai_3804812415578571299.jpg"
+      ],
+      "videos": [
+        "/projects/codecrafters/snapinsta-ai_3804118397031273869.mp4"
+      ],
+      "count": 8,
+      "folder": "codecrafters"
+    },
+    "come-to-table": {
+      "images": [
+        "/projects/come-to-table/snapinsta-ai_3818960709770770831.jpg",
+        "/projects/come-to-table/snapinsta-ai_3818960709770804583.jpg",
+        "/projects/come-to-table/snapinsta-ai_3818960710014073838.jpg",
+        "/projects/come-to-table/snapinsta-ai_3818960710618007729.jpg",
+        "/projects/come-to-table/snapinsta-ai_3818960711414933732.jpg",
+        "/projects/come-to-table/snapinsta-ai_3820455514300120409.jpg"
+      ],
+      "videos": [
+        "/projects/come-to-table/snapinsta-ai_3819716073931917222.mp4"
+      ],
+      "count": 7,
+      "folder": "come to the table"
+    },
+    "crispy-crave": {
+      "images": [
+        "/projects/crispy-crave/snapinsta-ai_3793200934541709792.jpg",
+        "/projects/crispy-crave/snapinsta-ai_3794680891025547036.jpg",
+        "/projects/crispy-crave/snapinsta-ai_3794680891369485495.jpg",
+        "/projects/crispy-crave/snapinsta-ai_3794680891696614796.jpg",
+        "/projects/crispy-crave/snapinsta-ai_3794680896092289502.jpg",
+        "/projects/crispy-crave/snapinsta-ai_3794680896587180111.jpg"
+      ],
+      "videos": [
+        "/projects/crispy-crave/snapinsta-ai_3793956506774227904.mp4"
+      ],
+      "count": 7,
+      "folder": "crispy_crave"
+    },
+    "dashroute": {
+      "images": [
+        "/projects/dashroute/snapinsta-ai_3829122607073851805.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122607098966407.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122607208030189.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122607400997195.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122607602325758.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122607744930365.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122608415987292.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122608416000165.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122608634103805.jpg",
+        "/projects/dashroute/snapinsta-ai_3829122610026633501.jpg",
+        "/projects/dashroute/snapinsta-ai_3830557133658823377.jpg"
+      ],
+      "videos": [
+        "/projects/dashroute/snapinsta-ai_3829862931224283010.mp4"
+      ],
+      "count": 12,
+      "folder": "dashroute"
+    },
+    "fiora": {
+      "images": [
+        "/projects/fiora/snapinsta-ai_3788127613827788616.jpg",
+        "/projects/fiora/snapinsta-ai_3789637539896785335.jpg",
+        "/projects/fiora/snapinsta-ai_3789637540534302357.jpg",
+        "/projects/fiora/snapinsta-ai_3789637540802733527.jpg",
+        "/projects/fiora/snapinsta-ai_3789637541113159526.jpg",
+        "/projects/fiora/snapinsta-ai_3789637541666788257.jpg",
+        "/projects/fiora/snapinsta-ai_3789637541960356820.jpg",
+        "/projects/fiora/snapinsta-ai_3789637542421773012.jpg"
+      ],
+      "videos": [
+        "/projects/fiora/snapinsta-ai_3788882635918680241.mp4"
+      ],
+      "count": 9,
+      "folder": "fiora"
+    },
+    "foodsprint": {
+      "images": [
+        "/projects/foodsprint/snapinsta-ai_3818960709770770831.jpg",
+        "/projects/foodsprint/snapinsta-ai_3818960709770804583.jpg",
+        "/projects/foodsprint/snapinsta-ai_3818960710014073838.jpg",
+        "/projects/foodsprint/snapinsta-ai_3818960710618007729.jpg",
+        "/projects/foodsprint/snapinsta-ai_3818960711414933732.jpg",
+        "/projects/foodsprint/snapinsta-ai_3820455514300120409.jpg"
+      ],
+      "videos": [
+        "/projects/foodsprint/snapinsta-ai_3815337051332427056.mp4"
+      ],
+      "count": 7,
+      "folder": "foodsprint"
+    },
+    "healthora": {
+      "images": [
+        "/projects/healthora/snapinsta-ai_3839269460213047212.jpg",
+        "/projects/healthora/snapinsta-ai_3839269460984813808.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461161001163.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461177729472.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461379065276.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461387494289.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461488130544.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461840435881.jpg",
+        "/projects/healthora/snapinsta-ai_3839269461865607250.jpg",
+        "/projects/healthora/snapinsta-ai_3839269462587065560.jpg",
+        "/projects/healthora/snapinsta-ai_3840764373107698197.jpg",
+        "/projects/healthora/snapinsta-ai_3840764373116080439.jpg",
+        "/projects/healthora/snapinsta-ai_3840764373149638005.jpg",
+        "/projects/healthora/snapinsta-ai_3840764373309023811.jpg"
+      ],
+      "videos": [
+        "/projects/healthora/snapinsta-ai_3840024916927011372.mp4"
+      ],
+      "count": 15,
+      "folder": "healthora"
+    },
+    "horizon": {
+      "images": [
+        "/projects/horizon/snapinsta-ai_3824789295618452300.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072183068516.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072384401706.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072401155009.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072468269333.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072493464865.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072501804711.jpg",
+        "/projects/horizon/snapinsta-ai_3826231072535357778.jpg",
+        "/projects/horizon/snapinsta-ai_3826231073441317614.jpg",
+        "/projects/horizon/snapinsta-ai_3826231074221478829.jpg",
+        "/projects/horizon/snapinsta-ai_3826231076469631642.jpg"
+      ],
+      "videos": [
+        "/projects/horizon/snapinsta-ai_3825499269894523855.mp4"
+      ],
+      "count": 12,
+      "folder": "horizon executive search"
+    },
+    "steel-strength": {
+      "images": [
+        "/projects/steel-strength/snapinsta-ai_3845113102421795711.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113102623129401.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113102715416135.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113102790906966.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113102866393273.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113103042577921.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113103193568793.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113103319425004.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113104376343400.jpg",
+        "/projects/steel-strength/snapinsta-ai_3845113104955169819.jpg"
+      ],
+      "videos": [],
+      "count": 10,
+      "folder": "steel strength"
+    },
+    "super": {
+      "images": [
+        "/projects/super/snapinsta-ai_3844358163235945354.jpg",
+        "/projects/super/snapinsta-ai_3844358163235954834.jpg",
+        "/projects/super/snapinsta-ai_3844358163688957382.jpg",
+        "/projects/super/snapinsta-ai_3844358163747651910.jpg",
+        "/projects/super/snapinsta-ai_3844358163781226802.jpg",
+        "/projects/super/snapinsta-ai_3844358164745939632.jpg",
+        "/projects/super/snapinsta-ai_3844358165307952490.jpg",
+        "/projects/super/snapinsta-ai_3844358165433755770.jpg",
+        "/projects/super/snapinsta-ai_3844358165769316609.jpg",
+        "/projects/super/snapinsta-ai_3844358166012606472.jpg"
+      ],
+      "videos": [],
+      "count": 10,
+      "folder": "super"
+    },
+    "titanbuild": {
+      "images": [
+        "/projects/titanbuild/snapinsta-ai_3808813811013501395.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813811231562095.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813811441329329.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813811609089157.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813811625859141.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813811743300281.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813812078836949.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813812162741156.jpg",
+        "/projects/titanbuild/snapinsta-ai_3808813813177716862.jpg",
+        "/projects/titanbuild/snapinsta-ai_3810263341897737089.jpg"
+      ],
+      "videos": [
+        "/projects/titanbuild/snapinsta-ai_3809569158053856198.mp4"
+      ],
+      "count": 11,
+      "folder": "titanbulid co"
+    },
+    "twirl-bowl": {
+      "images": [
+        "/projects/twirl-bowl/snapinsta-ai_3853010385356285092.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010385557603521.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010385758962574.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010385859606482.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010386203543053.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010386220342786.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010386471999495.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010386488769199.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010386681720485.jpg",
+        "/projects/twirl-bowl/snapinsta-ai_3853010387352780872.jpg"
+      ],
+      "videos": [],
+      "count": 10,
+      "folder": "twirl bowl"
+    },
+    "velvet-voyage": {
+      "images": [
+        "/projects/velvet-voyage/snapinsta-ai_3852270419684765746.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270419743485166.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270419953239122.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420087419016.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420104212525.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420120961720.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420171350595.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420246797110.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420456511463.jpg",
+        "/projects/velvet-voyage/snapinsta-ai_3852270420498448889.jpg"
+      ],
+      "videos": [],
+      "count": 10,
+      "folder": "velvet voyage"
+    },
+    "vexon": {
+      "images": [
+        "/projects/vexon/snapinsta-ai_3784564177659089721.jpg",
+        "/projects/vexon/snapinsta-ai_3784564177675838739.jpg",
+        "/projects/vexon/snapinsta-ai_3784564178028180099.jpg",
+        "/projects/vexon/snapinsta-ai_3784564178170760401.jpg",
+        "/projects/vexon/snapinsta-ai_3784564178665670119.jpg"
+      ],
+      "videos": [
+        "/projects/vexon/snapinsta-ai_3783809641177223467.mp4"
+      ],
+      "count": 6,
+      "folder": "vexon"
+    },
+    "vortex": {
+      "images": [
+        "/projects/vortex/snapinsta-ai_3845777620776855296.jpg",
+        "/projects/vortex/snapinsta-ai_3845777621313771725.jpg",
+        "/projects/vortex/snapinsta-ai_3845777621322127986.jpg",
+        "/projects/vortex/snapinsta-ai_3845777621598930666.jpg",
+        "/projects/vortex/snapinsta-ai_3845777621926107329.jpg",
+        "/projects/vortex/snapinsta-ai_3845777621926133619.jpg",
+        "/projects/vortex/snapinsta-ai_3845777622068747673.jpg"
+      ],
+      "videos": [],
+      "count": 7,
+      "folder": "vortex motors"
+    }
+  },
+  "certificates": [
+    {
+      "id": "turkicskills-2025",
+      "src": "/certs/20260515_225814_lmc_8.4.png",
+      "title": "TurkicSkills 2025 \u2014 Graphic Design Technology",
+      "subtitle": "International Competitor \u00b7 Aktau, Kazakhstan",
+      "featured": true,
+      "type": "image"
+    },
+    {
+      "id": "coursera-graphic-design",
+      "src": "/certs/coursera-2bc0l0qsttzi.png",
+      "title": "Graphic Design",
+      "subtitle": "Adobe Authorized \u00b7 Coursera \u00b7 May 2026",
+      "type": "image"
+    },
+    {
+      "id": "coursera-design-ai",
+      "src": "/certs/coursera-otyngkg3g5ko.png",
+      "title": "Design Fundamentals with AI",
+      "subtitle": "Adobe Authorized \u00b7 Coursera \u00b7 May 2026",
+      "type": "image"
+    }
+  ]
+}
